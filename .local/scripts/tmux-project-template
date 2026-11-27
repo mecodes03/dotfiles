@@ -19,7 +19,7 @@ tmux send-keys -t "$SESSION_NAME:ai" "/home/mecodes/.bun/bin/opencode" C-m
 #    → Adjust the path below to point to your Obsidian vault
 VAULT_PATH="~/vault/work"   # Change this if your vault is elsewhere
 tmux new-window -t "$SESSION_NAME" -n "notes" -c "$VAULT_PATH"
-tmux send-keys -t "$SESSION_NAME:notes" "nvim" C-m
+tmux send-keys -t "$SESSION_NAME:notes" "vault" C-m
 
 # 5. Create the btop window
 tmux new-window -t "$SESSION_NAME" -n "machine" -c "$PWD"
